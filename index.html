@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Places & Prices – AI Travel Recommendations</title>
+  <meta name="description" content="Places And Prices LLC – AI-powered platform that helps travelers discover the best destinations, hotels and flights based on preferences and budget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+    /* Hero */
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 80px 24px 60px;
+      background: radial-gradient(ellipse at top, #1e293b 0%, #0f172a 70%);
+    }
+    .badge {
+      display: inline-block;
+      background: #1e3a8a;
+      color: #93c5fd;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(2.3rem, 5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #94a3b8;
+      max-width: 620px;
+      margin-bottom: 36px;
+    }
+    .btn {
+      display: inline-block;
+      background: #3b82f6;
+      color: white;
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: #2563eb; }
+
+    /* Sections */
+    section { padding: 70px 0; }
+    h2 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .section-desc {
+      text-align: center;
+      color: #94a3b8;
+      max-width: 620px;
+      margin: 0 auto 48px;
+    }
+
+    /* Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 32px;
+    }
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+      color: #f1f5f9;
+    }
+    .card p { color: #94a3b8; font-size: 0.95rem; }
+    .icon { font-size: 26px; margin-bottom: 14px; }
+
+    /* Product */
+    .product-box {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .product-box h3 {
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+      color: #f1f5f9;
+    }
+    .product-box p {
+      color: #94a3b8;
+      margin-bottom: 14px;
+    }
+    .product-box ul {
+      margin: 16px 0 0 20px;
+      color: #94a3b8;
+    }
+    .product-box li { margin-bottom: 8px; }
+
+    /* About */
+    .about {
+      background: #1e293b;
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .about p { color: #94a3b8; margin-bottom: 14px; }
+    .company-name { color: #60a5fa; font-weight: 600; }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+    }
+    .contact p { color: #94a3b8; margin-bottom: 20px; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 36px 24px;
+      color: #64748b;
+      font-size: 0.9rem;
+      border-top: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="badge">Early Access</div>
+    <h1>Discover the best places<br>at the best prices</h1>
+    <p>AI-powered travel platform that recommends personalized destinations, hotels and flights based on your preferences and budget.</p>
+    <a href="#product" class="btn">Learn More</a>
+  </section>
+
+  <!-- Features -->
+  <section>
+    <div class="container">
+      <h2>What we are building</h2>
+      <p class="section-desc">A smarter way to plan travel using artificial intelligence.</p>
+      
+      <div class="features">
+        <div class="card">
+          <div class="icon">✈️</div>
+          <h3>Destination Discovery</h3>
+          <p>Our AI analyzes thousands of destinations and suggests places that match your travel style, interests and budget.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🏨</div>
+          <h3>Hotels & Flights</h3>
+          <p>Compare real-time prices for hotels and flights and find the best combinations for your trip.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🤖</div>
+          <h3>Personalized Recommendations</h3>
+          <p>The system learns from your preferences to deliver better suggestions over time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product -->
+  <section id="product">
+    <div class="container">
+      <h2>Product Overview</h2>
+      <p class="section-desc">Places & Prices is an AI travel recommendation engine designed for independent travelers and small groups.</p>
+      
+      <div class="product-box">
+        <h3>Core Features</h3>
+        <p>Users describe their ideal trip (budget, travel dates, preferred activities, climate, etc.). The AI then generates personalized destination recommendations and pairs them with relevant hotel and flight options.</p>
+        <ul>
+          <li>AI-powered destination matching</li>
+          <li>Real-time hotel and flight price comparison</li>
+          <li>Personalized travel suggestions based on user preferences</li>
+          <li>Simple web interface for quick trip planning</li>
+        </ul>
+        <p style="margin-top: 20px;">The platform is currently in active development. We are preparing the first version for early users.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section>
+    <div class="container">
+      <div class="about">
+        <h2>About the Company</h2>
+        <p><span class="company-name">Places And Prices LLC</span> is a U.S.-based startup focused on applying artificial intelligence to travel planning.</p>
+        <p>Our goal is to reduce the time and complexity of finding the right destination and booking the best options, by letting AI do the research.</p>
+        <p>We are building the first version of the product and preparing for early access launch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>For partnership or early access inquiries:</p>
+      <a href="mailto:hello@placesandprices.com" class="btn">hello@placesandprices.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 Places And Prices LLC. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
